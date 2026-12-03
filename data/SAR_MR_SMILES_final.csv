@@ -1,0 +1,40 @@
+compound,smiles,status,formula,mw,note
+SAR-v1,N1(C[C@H]([C@@H](C1)c1ccc(F)cc1)Nc1ccnc(F)c1)c1ncn(c1)Cl,ok,C18H16ClF2N5,375.81,
+SAR-v2,N1(C[C@H]([C@@H](C1)c1ccc(F)cc1)Nc1ccnc(F)c1)c1nc[nH]c1,ok,C18H17F2N5,341.37,
+SAR-v3,N1(C[C@H](C(=C1)c1ccc(F)cc1)Nc1ccnc(F)c1)c1ncn(c1)F,ok,C18H14F3N5,357.34,
+SAR-v4,N1(C[C@H]([C@@H](C1)c1ccc(F)cc1)Nc1ccnc(F)c1)S(=O)(=O)c1ncn(c1)Cl,ok,C18H16ClF2N5O2S,439.88,
+SAR-v5,N1(C[C@H](C(=C1)c1ccc(F)cc1)Nc1ccnc(F)c1)S(=O)(=O)c1ncn(c1)F,ok,C18H14F3N5O2S,421.40,
+SAR-v6,N1(C[C@H](C(=C1)c1ccc(F)cc1)Nc1ccnc(F)c1)S(=O)(=O)c1ncn(c1)OC,ok,C19H17F2N5O3S,433.44,
+SAR-v7,n1(cc(c(c1)c1ccc(F)cc1)Cc1ccnc(F)c1)S(=O)(=O)c1ncn(c1)Cl,ok,C19H13ClF2N4O2S,434.86,
+SAR-v8,N1(C[C@H]([C@@H](C1)c1ccc(F)cc1)Nc1ccncc1)S(=O)(=O)c1ncn(c1)Cl,ok,C18H17ClFN5O2S,421.89,
+SAR-v9,N1(C[C@H](C(=C1)c1ccccc1)Nc1ccncc1)S(=O)(=O)c1ncn(c1)Cl,ok,C18H16ClN5O2S,401.88,
+SAR-v10,N1(C[C@H](C(=C1)c1ccccc1)Nc1ccnc(F)c1)S(=O)(=O)c1ncn(c1)Cl,ok,C18H15ClFN5O2S,419.87,
+SAR-v11,[C@@H](c1cc(Cl)cc2[nH]ncc12)(C(=O)N)Nc1ccc2c(c1)CNC2,ok,C17H16ClN5O,341.80,
+SAR-v12,[C@@H](c1cc(Cl)cc2[nH]ncc12)(C(=O)[NH]=C(C)C)Nc1ccc2c(c1)CN(C2)F,FAILS TO PARSE,,,does not parse: [NH]=C valence error
+SAR-v13,[C@@H](c1cc(Cl)cc2[nH]ncc12)(C(=O)N[C@@H](C)O)Nc1ccc2c(c1)CNC2,ok,C19H20ClN5O2,385.86,
+SAR-v14,[C-](c1[c-]c(Cl)[c-]c2[nH]n[c-]c12)(C(=O)N[C-]([C-3])O)Nc1[c-][c-]c2c([c-]1)[C-2]N[C-2]2,SUSPECT,C19H5ClN5O2-15,370.74,"parses but chemically invalid (carbanion [C-] atoms, net charge -15)"
+SAR-v15,[C-](c1[c-]c(Cl)[c-]c2[nH]c[c-]c12)(C(=O)N[C-]([C-3])O)Nc1[c-][c-]c2c([c-]1)[C-2]N[C-2]2,SUSPECT,C20H6ClN4O2-15,369.75,"parses? check — carbanion [C-] atoms from a bad export; doc marks ""Very Bad"""
+SAR-v16,[C@@H](c1cc(Cl)cc2[nH]ncc12)(C(=O)N[C@H](O)F)Nc1ccc2c(c1)CNC2,ok,C18H17ClFN5O2,389.82,
+SAR-v17,N[C@@H](NC(=O)[C@@H](c1cc(Cl)cc2c1cn[nH]2)Nc1ccc2c(c1)CNC2)F,ok,C18H18ClFN6O,388.83,
+SAR-v18,CN[C@@H](NC(=O)[C@@H](c1cc(Cl)cc2c1cn[nH]2)Nc1ccc2c(c1)CNC2)F,ok,C19H20ClFN6O,402.86,
+SAR-v19,[C@@H](c1cc(Cl)cc2[nH]ncc12)(C(=O)N[C@@H](F)NC=O)Nc1ccc2c(c1)CNC2,ok,C19H18ClFN6O2,416.84,
+SAR-v20,C@@H](c1cc(Cl)cc2[nH]ncc12)(C(=O)N[C@H](N)Cl)Nc1ccc2c(c1)CNC2,FAILS TO PARSE,,,"does not parse: missing opening ""["" — see repaired row below"
+SAR-v20 (repaired),[C@@H](c1cc(Cl)cc2[nH]ncc12)(C(=O)N[C@H](N)Cl)Nc1ccc2c(c1)CNC2,ok (repaired),C18H18Cl2N6O,405.29,"opening ""["" restored — verify this is the intended structure"
+MR-v1,n1(c(c(c(c1)C1=CCNC=C1)N[C@@H](N)F)O)S(=O)(=O)c1ncn(c1)Cl,ok,C13H14ClFN6O3S,388.81,
+MR-v2,c1cc(ccc1Cl)CN(S(=O)(=O)c1c[nH]c(n1)Cl)c1ncn(c1)F,ok,C13H10Cl2FN5O2S,390.23,
+MR-v3,c1cc(ccc1F)CN(S(=O)(=O)c1c[nH]c(n1)Cl)c1ncn(c1)F,ok,C13H10ClF2N5O2S,373.77,
+MR-v4,c1cc(ccc1Cl)CN(S(=O)(=O)c1ccc(nc1)Cl)c1nc[nH]c1,ok,C15H12Cl2N4O2S,383.26,
+MR-v5,,missing,,,no SMILES written in project document
+MR-v6,N(C1=[C]N([C]=N1)F)(S(=O)(=O)C1=[C]N=C([C]=[C]1)Cl)[C]C1=[C][C]=C([C]=[C]1)Cl,SUSPECT,C15Cl2FN4O2S,390.16,"parses but chemically invalid ([C] radical atoms, no hydrogens)"
+MR-v7,N(C1=[C]N[C]=N1)(S(=O)(=O)C1=[C]N=C([C]=[C]1)Cl)[C]C1=[C][C]=[C][C]=[C]1,ok,C15HClN4O2S,336.72,parses but chemically invalid ([C] radical atoms)
+MR-v8,N(C1=[C]N[C]=N1)([C]C1=[C][C]=C([C]=[C]1)Cl)[C]C1=[C]N=C([C]=[C]1)Cl,ok,C16HCl2N4,320.12,parses but chemically invalid ([C] radical atoms)
+MR-v9,N(C1=[C]N[C]=N1)([C]C1=[C][C]=C([C]=[C]1)Cl)SC1=[C]N=C([C]=[C]1)Cl,ok,C15HCl2N4S,340.17,parses but chemically invalid ([C] radical atoms)
+MR-v10,,missing,,,no SMILES written in project document
+MR-v11,,missing,,,no SMILES written in project document
+MR-v12,c1cc(ccc1Cl)CN(S(=O)(=O)c1ccc(nc1)O)c1c[nH]cc1,ok,C16H14ClN3O3S,363.83,
+MR-v13,N1(C[C@@H](N[C@@H](C1)S(=O)(=O)c1cnc(cc1)Cl)c1c[nH]cn1)c1ccc(cc1)Cl,ok,C18H17Cl2N5O2S,438.34,
+MR-v14,N1(C[C@@H](N[C@@H](C1)S(=O)(=O)c1cnc(cc1)Cl)c1c[nH]cn1)c1ccc(cc1)F,ok,C18H17ClFN5O2S,421.89,
+MR-v15,,missing,,,no SMILES written in project document
+MR-v16,N1(C[C@@H](N[C@@H](C1)[S@@](=O)c1cnc(cc1)Cl)c1c[nH]cn1)c1ccc(cc1)O,ok,C18H18ClN5O2S,403.90,
+MR-v17,N1(C[C@@H](N[C@@H](C1)[S@@](=O)c1cnc(cc1)Cl)c1c[nH]cn1)c1ccc(cc1)Cl,ok,C18H17Cl2N5OS,422.34,
+MR-v18,N1(c2c(N[C@@H](C1)S(=O)(=O)c1cnc(cc1)Cl)c[nH]c2)c1ccc(cc1)Cl,ok,C17H14Cl2N4O2S,409.30,

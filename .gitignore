@@ -1,0 +1,22 @@
+# Docking and simulation output (~1.5 GB) - regenerate with the pipeline
+*.pdbqt
+*.nc
+*.rst
+*.prmtop
+*.inpcrd
+*.mdcrd
+ensemble_runs/
+mmgbsa_run/
+docking_outputs/
+docked_poses_pdb/
+converted_pdbs/
+converted_sdf*/
+ligands_pdbqt/
+lead_ligands/
+*.sdf
+*.log
+.acpype_tmp*/
+
+__pycache__/
+*.pyc
+.DS_Store
