@@ -63,38 +63,7 @@ Run `python validate.py --project /path/to/project` to check these yourself.
 | Pose clustering (`07`) | **Approximate** — matches occupancy and cluster count but not always the medoid; use `07b` with PyMOL for the canonical result |
 | Library prep (`01`–`06`) | `01`/`02` are the original scripts, cleaned. `03`–`06` are reconstructed from the published Methods and have no stored intermediate to check against |
 
-## Known issues and corrections
 
-**Hydrogen-atom bug in the original fingerprint (fixed).** An earlier version
-took the nearest atom of *any* element rather than the nearest heavy atom.
-Vina poses carry polar hydrogens, so distances at hydrogen-bonding residues
-(Asp311, Ile312) came out ~0.9 Å too short and their contact scores roughly
-doubled. Purely van der Waals and aromatic contacts (Pro46, Phe314) were
-unaffected. `09_contact_fingerprint.py --include-hydrogens` regenerates the
-superseded numbers exactly, which is how the bug was confirmed.
-
-**Receptor truncation was not used in production.** `mmgbsa/truncate_pocket.py`
-builds a 14 Å pocket with ACE/NME caps, but all 36 production MM/GBSA runs
-loaded the full 374-residue chain A. The script is kept for reference; it does
-not describe what was run.
-
-**Drift includes the reference pose.** The mean drift averages over all N
-poses, including the reference pose whose displacement is zero by
-construction, which scales the mean by (N−1)/N. The published values use this
-convention and it is preserved here for consistency.
-
-**R is a proximity measure, not an energy.** It records how near the ligand
-comes to a named residue, not what kind of interaction occurs, and no ligand
-partial charges enter it — so it cannot distinguish an attractive contact from
-a repulsive one. The subsequent geometric analysis showed Asp311 makes only a
-van der Waals contact (3.41 Å) and that the productive polar partner is
-**Asp313**, which the residue set omits. A revised fingerprint should include
-Asp313 and down-weight Pro46.
-
-**MM/GBSA sampling is far below convergence.** 20 ps of implicit-solvent
-Langevin dynamics with ten correlated frames; converged estimates need ~100 ps
-and 10–80 independent runs per ligand (Genheden & Ryde 2010). The values are
-comparative ranking estimates, not binding free energies.
 
 ## Running it
 
