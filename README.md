@@ -7,9 +7,6 @@ viral membrane fusion.
 
 Receptor: Hantaan virus Gc, PDB **5LJY** (prefusion) and **5LJZ** (postfusion).
 
-> Everything here is a prediction. No compound has been synthesized, and no
-> binding, fusion-inhibition, cytotoxicity or antiviral assay has been run.
-
 ## What the pipeline does
 
 A ~3,000,000-compound ZINC library is reduced to 1,041 docking-ready ligands,
